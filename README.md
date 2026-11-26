@@ -15,10 +15,10 @@ LLM function calling and text-to-speech in Telugu, Hindi and English.
 
 #### Tech
 
-**Languages & frameworks:** Python · FastAPI · LangChain · LangGraph · Pipecat
-**AI:** LLM function calling · RAG · embeddings and vector DBs (Chroma) · prompt engineering · LLM evals
-**Voice:** STT / TTS · VAD and barge-in · WebRTC · Indian-language speech (Sarvam)
-**Engineering:** Docker · Git · GitHub Actions · pytest · Linux / WSL
+- **Languages & frameworks:** Python · FastAPI · LangChain · LangGraph · Pipecat
+- **AI:** LLM function calling · RAG · embeddings and vector DBs (Chroma) · prompt engineering · LLM evals
+- **Voice:** STT / TTS · VAD and barge-in · WebRTC · Indian-language speech (Sarvam)
+- **Engineering:** Docker · Git · GitHub Actions · pytest · Linux / WSL
 
 #### Contact
 
